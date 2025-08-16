@@ -25,14 +25,14 @@ Just run install-svm.sh
 Following is the configuration of this example.
 
 - Management VIP: 198.18.134.200/18
-- Management host IP: 198.18.134.201
+- Management host IP: 198.18.134.201/18
 - Management GW: 198.18.128.1
-- Data VIP : 198.18.1.200
-- Data host IP: 198.18.1.201
+- Data VIP : 198.18.1.200/18
+- Data host IP: 198.18.1.201/18
 - Data GW: 198.18.1.22 (dummy)
 - DNS: 198.18.128.1 (dummy)
 - NTP: 198.18.134.22, 198.18.1.11 (chrony)
-- VMSize: must chooxe XLarge for Advanced SVM, some apps faail to boot with Large
+- VMSize: must chooxe XLarge for Advantage SVM, some apps fail to boot with Large
 - Don't forget to set "ThinProvisioned = true" if you would like to save the storage
 - Don't forget to set "IgnoreDiagnosticsCheckFailure = "True"" if your system does not meet the required specifications
 
